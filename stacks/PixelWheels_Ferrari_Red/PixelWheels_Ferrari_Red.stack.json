@@ -1,0 +1,25 @@
+{
+  "format": "ply2d-stack/1",
+  "name": "PixelWheels_Ferrari_Red",
+  "size": [
+    46,
+    48,
+    16
+  ],
+  "slices": 16,
+  "pivot": [
+    22.5,
+    23.5,
+    0
+  ],
+  "offset": [
+    0,
+    0,
+    0
+  ],
+  "voxels": 32040,
+  "colors": 161,
+  "files": {
+    "slices": "PixelWheels_Ferrari_Red_slices.png"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "format": "ply2d-stack/1",
+  "name": "PixelWheels_PoliceCar",
+  "size": [
+    39,
+    48,
+    16
+  ],
+  "slices": 16,
+  "pivot": [
+    19,
+    23.5,
+    0
+  ],
+  "offset": [
+    0,
+    0,
+    0
+  ],
+  "voxels": 26052,
+  "colors": 172,
+  "files": {
+    "slices": "PixelWheels_PoliceCar_slices.png"
+  }
+}

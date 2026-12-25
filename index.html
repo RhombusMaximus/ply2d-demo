@@ -23,7 +23,7 @@
 <body>
 <header>
   <h1>ply2d × Uproar</h1>
-  <p class="sub">Four Uproar building sprites carved into voxel volumes with <a href="https://github.com/danielwh2/ply2d" target="_blank">ply2d</a>'s visual-hull carver, rendered live on a plain 2D canvas — zero WebGL, zero dependencies. The two visible isometric facades were deskewed into front/side views; back and top are inferred. Drag to spin, or click EXPLODE.</p>
+  <p class="sub">Four Uproar building sprites carved into voxel volumes with <a href="https://github.com/danielwh2/ply2d" target="_blank">ply2d</a>'s visual-hull carver, rendered live on a plain 2D canvas — zero WebGL, zero dependencies. The buildings’ two visible isometric facades were deskewed into front/side views; back and top are inferred. Drag to spin, or click EXPLODE.</p>
 </header>
 <div class="row" id="row"></div>
 <footer>
@@ -33,6 +33,7 @@
 <script type="module">
 const NAMES = ['brownold_master_1','beige_master','oldpinkhotel_master_1','green_master_2'];
 const LABEL = { brownold_master_1:'Brown Brick Tower', beige_master:'Beige Tower', oldpinkhotel_master_1:'Old Pink Hotel', green_master_2:'Green Tower' };
+const CARS = [['PixelWheels_PoliceCar','Police Cruiser'],['PixelWheels_Taxi','Taxi'],['PixelWheels_Ferrari_Red','Ferrari (Red)']];
 const row = document.getElementById('row');
 const { createSpriteStack } = await import('./ply2d/index.js');
 const { loadVolume } = await import('./ply2d/importers/index.js');
@@ -46,6 +47,18 @@ for (const name of NAMES) {
   const btn = document.createElement('button'); btn.textContent = '💥 EXPLODE';
   card.append(canvas, label, btn); row.append(card);
   const st = createSpriteStack(canvas, { volume: vol, scale: 1.35, autoSpin: 0.7, shadow: true, interactive: true });
+  btn.addEventListener('click', () => st.explode());
+}
+for (const [name, label] of CARS) {
+  const vol = await loadVolume(new URL(`stacks/${name}/${name}.stack.json`, location.href).href);
+  const card = document.createElement('div'); card.className = 'card';
+  const canvas = document.createElement('canvas');
+  const lbl = document.createElement('div'); lbl.className = 'name';
+  // safe: label/voxel data only — no user input
+  lbl.innerHTML = `<span>${label}</span><span>${vol.w}×${vol.l}×${vol.h} · ${vol.occCount.toLocaleString()} vox</span>`;
+  const btn = document.createElement('button'); btn.textContent = '💥 EXPLODE';
+  card.append(canvas, lbl, btn); row.append(card);
+  const st = createSpriteStack(canvas, { volume: vol, scale: 4, autoSpin: 0.9, shadow: true, interactive: true });
   btn.addEventListener('click', () => st.explode());
 }
 document.title += ' — ready';
