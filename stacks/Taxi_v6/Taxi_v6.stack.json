@@ -1,0 +1,25 @@
+{
+  "format": "ply2d-stack/1",
+  "name": "Taxi_v6",
+  "size": [
+    87,
+    96,
+    26
+  ],
+  "slices": 26,
+  "pivot": [
+    43,
+    47.5,
+    0
+  ],
+  "offset": [
+    0,
+    0,
+    0
+  ],
+  "voxels": 217144,
+  "colors": 429,
+  "files": {
+    "slices": "Taxi_v6_slices.png"
+  }
+}
