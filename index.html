@@ -37,7 +37,7 @@ const row = document.getElementById('row');
 const { createSpriteStack } = await import('./ply2d/index.js');
 const { loadVolume } = await import('./ply2d/importers/index.js');
 for (const name of NAMES) {
-  const vol = await loadVolume(`stacks/${name}/${name}.stack.json`);
+  const vol = await loadVolume(new URL(`stacks/${name}/${name}.stack.json`, location.href).href);
   const card = document.createElement('div'); card.className = 'card';
   const canvas = document.createElement('canvas');
   const label = document.createElement('div'); label.className = 'name';
