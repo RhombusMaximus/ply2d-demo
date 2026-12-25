@@ -1,0 +1,25 @@
+{
+  "format": "ply2d-stack/1",
+  "name": "brownold_4view",
+  "size": [
+    101,
+    95,
+    110
+  ],
+  "slices": 110,
+  "pivot": [
+    50,
+    47,
+    0
+  ],
+  "offset": [
+    0,
+    0,
+    0
+  ],
+  "voxels": 602144,
+  "colors": 12140,
+  "files": {
+    "slices": "brownold_4view_slices.png"
+  }
+}
