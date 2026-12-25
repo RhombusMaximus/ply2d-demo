@@ -1,0 +1,25 @@
+{
+  "format": "ply2d-stack/1",
+  "name": "green_master_v2",
+  "size": [
+    86,
+    128,
+    128
+  ],
+  "slices": 128,
+  "pivot": [
+    42.5,
+    63.5,
+    0
+  ],
+  "offset": [
+    0,
+    0,
+    0
+  ],
+  "voxels": 692204,
+  "colors": 971,
+  "files": {
+    "slices": "green_master_v2_slices.png"
+  }
+}

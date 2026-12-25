@@ -3,13 +3,13 @@
   "name": "Ferrari_Red_v2",
   "size": [
     96,
-    55,
-    38
+    54,
+    39
   ],
-  "slices": 38,
+  "slices": 39,
   "pivot": [
     47.5,
-    27,
+    26.5,
     0
   ],
   "offset": [
@@ -17,8 +17,8 @@
     0,
     0
   ],
-  "voxels": 112884,
-  "colors": 425,
+  "voxels": 120202,
+  "colors": 491,
   "files": {
     "slices": "Ferrari_Red_v2_slices.png"
   }

@@ -1,0 +1,25 @@
+{
+  "format": "ply2d-stack/1",
+  "name": "brownlight_master_2_v2",
+  "size": [
+    128,
+    86,
+    128
+  ],
+  "slices": 128,
+  "pivot": [
+    63.5,
+    42.5,
+    0
+  ],
+  "offset": [
+    0,
+    0,
+    0
+  ],
+  "voxels": 875553,
+  "colors": 909,
+  "files": {
+    "slices": "brownlight_master_2_v2_slices.png"
+  }
+}

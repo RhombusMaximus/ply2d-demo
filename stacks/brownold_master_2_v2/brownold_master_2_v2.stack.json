@@ -1,0 +1,25 @@
+{
+  "format": "ply2d-stack/1",
+  "name": "brownold_master_2_v2",
+  "size": [
+    122,
+    128,
+    128
+  ],
+  "slices": 128,
+  "pivot": [
+    60.5,
+    63.5,
+    0
+  ],
+  "offset": [
+    0,
+    0,
+    0
+  ],
+  "voxels": 1652099,
+  "colors": 600,
+  "files": {
+    "slices": "brownold_master_2_v2_slices.png"
+  }
+}

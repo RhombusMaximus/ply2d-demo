@@ -1,0 +1,25 @@
+{
+  "format": "ply2d-stack/1",
+  "name": "beige_master_v2",
+  "size": [
+    128,
+    128,
+    128
+  ],
+  "slices": 128,
+  "pivot": [
+    63.5,
+    63.5,
+    0
+  ],
+  "offset": [
+    0,
+    0,
+    0
+  ],
+  "voxels": 1390036,
+  "colors": 1106,
+  "files": {
+    "slices": "beige_master_v2_slices.png"
+  }
+}
