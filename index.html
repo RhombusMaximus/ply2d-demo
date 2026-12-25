@@ -43,7 +43,7 @@ for (const [stack, label] of [['PoliceCar_v2','Police Cruiser'],['Ferrari_Red_v2
   lbl.innerHTML = `<span>${label}</span><span>${vol.w}×${vol.l}×${vol.h} · ${vol.occCount.toLocaleString()} vox</span>`;
   const btn = document.createElement('button'); btn.textContent = '💥 EXPLODE';
   card.append(canvas, lbl, btn); row.append(card);
-  const st = createSpriteStack(canvas, { volume: vol, scale: 4, autoSpin: 0.8, shadow: true, interactive: true, reducedMotion: false });
+  const st = createSpriteStack(canvas, { volume: vol, scale: stack === 'Ferrari_Red_v2' ? 2.6 : 3, autoSpin: 0.8, shadow: true, interactive: true, reducedMotion: false });
   btn.addEventListener('click', () => st.explode());
   (window.__stacks = window.__stacks || []).push(st);
 }
