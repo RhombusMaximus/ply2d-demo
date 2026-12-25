@@ -1,0 +1,25 @@
+{
+  "format": "ply2d-stack/1",
+  "name": "office_building_1_shop_1_v2",
+  "size": [
+    128,
+    127,
+    104
+  ],
+  "slices": 104,
+  "pivot": [
+    63.5,
+    63,
+    0
+  ],
+  "offset": [
+    0,
+    0,
+    0
+  ],
+  "voxels": 1537084,
+  "colors": 572,
+  "files": {
+    "slices": "office_building_1_shop_1_v2_slices.png"
+  }
+}
