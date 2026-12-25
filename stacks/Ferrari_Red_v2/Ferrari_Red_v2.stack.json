@@ -2,14 +2,14 @@
   "format": "ply2d-stack/1",
   "name": "Ferrari_Red_v2",
   "size": [
-    57,
-    61,
-    64
+    96,
+    55,
+    38
   ],
-  "slices": 64,
+  "slices": 38,
   "pivot": [
-    28,
-    30,
+    47.5,
+    27,
     0
   ],
   "offset": [
@@ -17,8 +17,8 @@
     0,
     0
   ],
-  "voxels": 141053,
-  "colors": 8700,
+  "voxels": 112884,
+  "colors": 425,
   "files": {
     "slices": "Ferrari_Red_v2_slices.png"
   }
