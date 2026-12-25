@@ -34,7 +34,7 @@
 const row = document.getElementById('row');
 const { createSpriteStack } = await import('./ply2d/index.js');
 const { loadVolume } = await import('./ply2d/importers/index.js');
-for (const [stack, label] of [['PoliceCar_v2','Police Cruiser'],['Ferrari_Red_v3','Ferrari (Red)'],['Taxi_v9','Taxi']]) {
+for (const [stack, label] of [['PoliceCar_v2','Police Cruiser'],['Ferrari_Red_v3','Ferrari (Red)'],['Taxi_v10','Taxi']]) {
   const vol = await loadVolume(new URL(`stacks/${stack}/${stack}.stack.json`, location.href).href);
   const card = document.createElement('div'); card.className = 'card';
   const canvas = document.createElement('canvas');
