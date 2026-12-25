@@ -46,8 +46,9 @@ for (const name of NAMES) {
   label.innerHTML = `<span>${LABEL[name]}</span><span>${vol.w}×${vol.l}×${vol.h} · ${vol.occCount.toLocaleString()} vox</span>`;
   const btn = document.createElement('button'); btn.textContent = '💥 EXPLODE';
   card.append(canvas, label, btn); row.append(card);
-  const st = createSpriteStack(canvas, { volume: vol, scale: 1.35, autoSpin: 0.7, shadow: true, interactive: true });
+  const st = createSpriteStack(canvas, { volume: vol, scale: 1.35, autoSpin: 0.7, shadow: true, interactive: true, reducedMotion: false });
   btn.addEventListener('click', () => st.explode());
+  (window.__stacks = window.__stacks || []).push(st);
 }
 for (const [name, label] of CARS) {
   const vol = await loadVolume(new URL(`stacks/${name}/${name}.stack.json`, location.href).href);
@@ -58,8 +59,9 @@ for (const [name, label] of CARS) {
   lbl.innerHTML = `<span>${label}</span><span>${vol.w}×${vol.l}×${vol.h} · ${vol.occCount.toLocaleString()} vox</span>`;
   const btn = document.createElement('button'); btn.textContent = '💥 EXPLODE';
   card.append(canvas, lbl, btn); row.append(card);
-  const st = createSpriteStack(canvas, { volume: vol, scale: 4, autoSpin: 0.9, shadow: true, interactive: true });
+  const st = createSpriteStack(canvas, { volume: vol, scale: 4, autoSpin: 0.9, shadow: true, interactive: true, reducedMotion: false });
   btn.addEventListener('click', () => st.explode());
+  (window.__stacks = window.__stacks || []).push(st);
 }
 document.title += ' — ready';
 window.__ready = true;
