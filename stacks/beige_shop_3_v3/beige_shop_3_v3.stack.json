@@ -1,0 +1,25 @@
+{
+  "format": "ply2d-stack/1",
+  "name": "beige_shop_3_v3",
+  "size": [
+    124,
+    128,
+    68
+  ],
+  "slices": 68,
+  "pivot": [
+    61.5,
+    63.5,
+    0
+  ],
+  "offset": [
+    0,
+    0,
+    0
+  ],
+  "voxels": 844353,
+  "colors": 759,
+  "files": {
+    "slices": "beige_shop_3_v3_slices.png"
+  }
+}

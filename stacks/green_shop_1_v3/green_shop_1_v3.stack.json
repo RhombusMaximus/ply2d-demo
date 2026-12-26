@@ -1,0 +1,25 @@
+{
+  "format": "ply2d-stack/1",
+  "name": "green_shop_1_v3",
+  "size": [
+    126,
+    128,
+    83
+  ],
+  "slices": 83,
+  "pivot": [
+    62.5,
+    63.5,
+    0
+  ],
+  "offset": [
+    0,
+    0,
+    0
+  ],
+  "voxels": 1227916,
+  "colors": 699,
+  "files": {
+    "slices": "green_shop_1_v3_slices.png"
+  }
+}

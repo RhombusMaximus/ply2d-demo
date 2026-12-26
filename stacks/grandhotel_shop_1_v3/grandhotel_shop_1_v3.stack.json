@@ -1,0 +1,25 @@
+{
+  "format": "ply2d-stack/1",
+  "name": "grandhotel_shop_1_v3",
+  "size": [
+    128,
+    103,
+    79
+  ],
+  "slices": 79,
+  "pivot": [
+    63.5,
+    51,
+    0
+  ],
+  "offset": [
+    0,
+    0,
+    0
+  ],
+  "voxels": 784496,
+  "colors": 847,
+  "files": {
+    "slices": "grandhotel_shop_1_v3_slices.png"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "format": "ply2d-stack/1",
+  "name": "oldpinkhotel_master_1_v3",
+  "size": [
+    128,
+    78,
+    80
+  ],
+  "slices": 80,
+  "pivot": [
+    63.5,
+    38.5,
+    0
+  ],
+  "offset": [
+    0,
+    0,
+    0
+  ],
+  "voxels": 557565,
+  "colors": 1003,
+  "files": {
+    "slices": "oldpinkhotel_master_1_v3_slices.png"
+  }
+}
